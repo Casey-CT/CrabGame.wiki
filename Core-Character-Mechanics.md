@@ -1,4 +1,16 @@
 # Core Mechanics
+## Player Input
+Characters will be fed input, frame by frame. Each input will be either 'Pressed', 'Held', 'Released' or 'Not Present'. Each of the following button types makes up a single frame:
+* MoveLeft
+* MoveRight
+* MoveForward
+* MoveBackward
+* AtkLeft
+* AtkRight
+* AtkSpecial
+
+To allow for easier implementation of AI fighters, or training mode input playback, user input will be tracked in a component separate from the character controller.
+
 ##  Movement
 Players will always be able to move, even when performing moves, or after taking a hit. Players can't build up additional speed while dashing, but existing momentum will continue to move the player while dashing.
 
