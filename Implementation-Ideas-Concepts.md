@@ -1,0 +1,2 @@
+# Implementation Ideas/Concepts
+WIP
