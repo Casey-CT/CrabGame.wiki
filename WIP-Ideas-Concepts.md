@@ -1,2 +1,0 @@
-# WIP Ideas/Concepts
-WIP
